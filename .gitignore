@@ -1,2 +1,8 @@
 .aider*
 C:\Users\henry\Desktop\project\FaithHopeLove\cbol.CBOLbibleActivity
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
