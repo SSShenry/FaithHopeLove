@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <Button
+        android:id="@+id/mprev"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:padding="0dp"
+        android:text="@string/msg_mprev" />
+
+    <Button
+        android:id="@+id/mleave"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:padding="0dp"
+        android:text="@string/msg_finish" />
+
+
+    <Button
+        android:id="@+id/mnext"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_toRightOf="@+id/mprev"
+        android:padding="0dp"
+        android:text="@string/msg_mnext" />
+    <Button
+        android:id="@+id/mmail"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_toRightOf="@+id/mnext"
+        android:padding="0dp"
+        android:text="@string/msg_mmail" />
+
+    <TextView
+        android:id="@+id/mmsg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:ems="15" >
+    </TextView>
+    <EditText
+        android:id="@+id/memo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/mprev"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_below="@+id/mmsg"
+        android:ems="15"
+        android:gravity="top|left" 
+        android:inputType="textMultiLine" >
+	<requestFocus />
+	</EditText>
+    <ToggleButton
+        android:id="@+id/isPress"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:padding="0dp"
+        android:ems="10"
+        android:layout_toLeftOf="@+id/mleave"
+        android:textOff="@string/memoGestureoff"
+        android:textOn="@string/memoGestureon"
+        />
+
+</RelativeLayout>

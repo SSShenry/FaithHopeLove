@@ -1,0 +1,71 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+table {  
+border: 1px solid #888888; 
+border-collapse: collapse;  
+}  
+tr, td {  
+ border: 1px solid #888888; 
+}  
+@font-face {font-family: "g6";
+src: url("COBSGreekWeb.ttf") format("truetype");}
+@font-face {font-family: "g7";
+src: url("cobsh.ttf") format("truetype");}
+@font-face {font-family: "g8";
+src: url("CharisSIL-R.ttf") format("truetype");
+}
+@font-face {font-family: "g9";
+src: url("openhan.ttf") format("truetype");
+}
+.g1 {font-family: "g6";}
+.g2 {font-family: "g7";}
+.g3 {font-family: "g8";line-height: "120%";}
+.g4 {font-family: "g9";}
+</style>
+<script type="text/javascript">
+var txt_w="100%";
+var txt_h="100%";
+function par(engs,chap,sec,mode)
+{
+       	window.web_call.par(engs,chap,sec,mode);
+}
+function setover()
+{
+    if (document.getElementById("ph"))
+	    document.getElementById("ph").style.height="40%";
+	if (document.getElementById("pb"))
+	    document.getElementById("pb").style.height="60%";
+}
+function init()
+{
+  document.getElementById("txt").style.width=txt_w;
+  document.getElementById("txt").style.height=txt_h;
+  window.web_call.wquery();
+}
+function setcolor(aa)
+{
+document.body.style.color=aa;
+}
+function disp_comm(aa)
+{
+    //clear all
+    while (document.firstChild)
+        document.removeChild(document.firstChild);
+    nid = document.createElement("div");
+    nid.setAttribute("id","txt");
+    nid.innerHTML="我終於搞定了";
+}
+function showtxt(aa)
+{
+  document.getElementById("txt").style.width=txt_w;
+  document.getElementById("txt").style.height=txt_h;
+  //document.getElementById("txt").innerHTML=decodeURIComponent(aa);
+  document.getElementById("txt").innerHTML=aa;
+}
+</script>
+</head>
+<body onload="init()">
+<div id="txt" style="float:left; display:inline;">信望愛資訊中心聖經工具註釋區：可以拖曳移動內容</div>
+</body></html>

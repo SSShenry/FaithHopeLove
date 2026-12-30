@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/anim_slide_out.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/anim/slide_out.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_history.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/history.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable-ldpi_ic_launcher.png.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable-ldpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_vsetup.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/vsetup.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/color_text_color.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/color/text_color.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_setup.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/setup.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable-hdpi_ic_launcher.png.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/anim_slide_in.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/anim/slide_in.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable_book_selector.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable/book_selector.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_main.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/main.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_audio_bible.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/audio_bible.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_memo.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/memo.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_main_sec.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/main_sec.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_comment.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/comment.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_main_bible.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/main_bible.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/layout_sndic.xml.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/layout/sndic.xml"
+    },
+    {
+        "merged": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/res/merged/release/drawable-mdpi_ic_launcher.png.flat",
+        "source": "/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/src/main/res/drawable-mdpi/ic_launcher.png"
+    }
+]

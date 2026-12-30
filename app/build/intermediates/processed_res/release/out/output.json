@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "applicationId": "cbol.CBOLbibleActivity",
+  "variantType": "BASE_APK",
+  "elements": [
+    {
+      "outputType": {
+        "type": "PROCESSED_RES"
+      },
+      "apkData": {
+        "type": "MAIN",
+        "splits": [],
+        "versionCode": 127,
+        "versionName": "7.07",
+        "outputFile": "app-release.apk",
+        "fullName": "release",
+        "baseName": "release",
+        "dirName": ""
+      },
+      "path": "resources-release.ap_",
+      "properties": {
+        "packageId": "cbol.CBOLbibleActivity",
+        "split": "",
+        "minSdkVersion": "21"
+      }
+    }
+  ]
+}

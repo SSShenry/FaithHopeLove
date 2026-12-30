@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_height="wrap_content"  
+android:layout_width="fill_parent"  
+> 
+<RelativeLayout 
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+        <TextView
+        android:id="@+id/isRotate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        
+        android:text="@string/msg_Rotate" />
+ <RadioGroup
+        android:id="@+id/Rot"
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentTop="true"
+        android:layout_toRightOf="@+id/isRotate"
+        android:layout_height="wrap_content"> 
+
+        <RadioButton
+            android:id="@+id/Auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/msg_auto" />
+        <RadioButton
+        android:id="@+id/Port"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/msg_port" />
+     <RadioButton
+        android:id="@+id/Land"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/msg_land" />
+
+    </RadioGroup>
+    <TextView
+        android:id="@+id/texts"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/Rot"
+        android:text="@string/text_size" />
+     
+
+    <SeekBar
+        android:id="@+id/seekBar_textsize"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/texts" />
+
+    <RadioGroup
+        android:id="@+id/RG_C"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/seekBar_textsize" >
+
+        <RadioButton
+            android:id="@+id/wfcolor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/msg_wfcolor" />
+
+        <RadioButton
+            android:id="@+id/wbcolor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_wbcolor" />
+
+        <RadioButton
+            android:id="@+id/tfcolor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_tfcolor" />
+
+        <RadioButton
+            android:id="@+id/tbcolor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_tbcolor" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/sR"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/RG_C"
+        android:text="@string/msg_sR"
+        android:textSize="20sp" />
+
+    <SeekBar
+        android:id="@+id/seekBar_RC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_below="@+id/RG_C"
+        android:layout_toRightOf="@+id/sR" />
+
+    <TextView
+        android:id="@+id/sG"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/sR"
+        android:text="@string/msg_sG"
+        android:textSize="20sp" />
+
+    <SeekBar
+        android:id="@+id/seekBar_GC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_below="@+id/seekBar_RC"
+        android:layout_toRightOf="@+id/sG" />
+
+    <TextView
+        android:id="@+id/sB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/sG"
+        android:text="@string/msg_sB"
+        android:textSize="20sp" />
+
+    <SeekBar
+        android:id="@+id/seekBar_BC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_below="@+id/seekBar_GC"
+        android:layout_toRightOf="@+id/sB" />
+
+    <Button
+        android:id="@+id/stop_setup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/seekBar_BC"
+        android:text="@string/msg_complete" />
+
+    <WebView
+        android:id="@+id/sample_v"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignRight="@+id/bot_reset"
+        android:layout_alignTop="@+id/RG_C"
+        android:layout_toRightOf="@+id/RG_C" />
+
+    <Button
+        android:id="@+id/bot_reset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/sample_txt"
+        android:layout_below="@+id/sample_v"
+        android:text="@string/msg_reset" />
+
+    <TextView
+        android:id="@+id/sample_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/RG_C"
+        android:layout_toRightOf="@+id/RG_C"
+        android:text="@string/sample_txt"
+        android:textSize="30sp" />
+
+</RelativeLayout>
+</ScrollView>

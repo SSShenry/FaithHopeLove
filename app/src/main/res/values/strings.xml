@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources> 
+    <string-array name="audiohb">
+        <item>unv1</item>
+        <item>tcv</item>
+        <item>Taiwanese</item>
+        <item>haka</item>
+        <item>Cantonese1</item>
+        <item>tai</item>
+        <item>apsk</item>
+        <item>hebrew</item>
+        <item>fj</item>
+        <item>greek</item>
+    </string-array>
+    <string name="msg_audiobible">有聲聖經</string>
+    <string-array name="audiohb_name">
+        <item>和合本</item>
+        <item>現代中文譯本</item>
+        <item>台語</item>
+        <item>客語</item>
+        <item>廣東話</item>
+        <item>台語2</item>
+        <item>紅皮聖經</item>
+        <item>希伯來</item>
+        <item>福州話</item>
+        <item>希臘文</item>
+    </string-array>
+    <integer-array name="audiohb_cfg">
+        <item>3</item>
+        <item>3</item>
+        <item>3</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
+    <string-array name="delem">
+       <item>零、</item>
+       <item>壹、</item>
+       <item>貳、</item>
+       <item>參、</item>
+       <item>肆、</item>
+       <item>伍、</item>
+       <item>陸、</item>
+       <item>柒、</item>
+       <item>捌、</item>
+       <item>玖、</item>
+       <item>拾</item>
+       <item>一、</item>
+       <item>二、</item>
+       <item>三、</item>
+       <item>四、</item>
+       <item>五、</item>
+       <item>六、</item>
+       <item>七、</item>
+       <item>八、</item>
+       <item>九、</item>
+       <item>十、</item>
+       <item>（一）</item>
+       <item>（二）</item>
+       <item>（三）</item>
+       <item>（四）</item>
+       <item>（五）</item>
+       <item>（六）</item>
+       <item>（七）</item>
+       <item>（八）</item>
+       <item>（九）</item>
+       <item>（十</item>
+       <item>1.</item>
+       <item>2.</item>
+       <item>3.</item>
+       <item>4.</item>
+       <item>5.</item>
+       <item>6.</item>
+       <item>7.</item>
+       <item>8.</item>
+       <item>9.</item>
+       <item>10.</item>
+       <item>11.</item>
+       <item>12.</item>
+       <item>13.</item>
+       <item>14.</item>
+       <item>15.</item>
+       <item>16.</item>
+       <item>17.</item>
+       <item>18.</item>
+       <item>19.</item>
+       <item>20.</item>
+       <item>(1</item>
+       <item>(2</item>
+       <item>(3)</item>
+       <item>(4)</item>
+       <item>(5)</item>
+       <item>(6)</item>
+       <item>(7)</item>
+       <item>(8)</item>
+       <item>(9)</item>
+       <item>●</item>
+       <item>◎</item>
+       <item>┌</item>
+       <item>│</item>
+       <item>├</item>
+       <item>└</item>
+       <item>☆</item>
+       <item>○</item>
+       <item>a.</item>
+       <item>b.</item>
+       <item>c.</item>
+       <item>d.</item>
+       <item>e.</item>
+       <item>f.</item>
+       <item>g.</item>
+       <item>h.</item>
+       <item>i.</item>
+       <item>j.</item>
+       <item>k.</item>
+       <item>A.</item>
+       <item>B.</item>
+       <item>C.</item>
+       <item>D.</item>
+       <item>E.</item>
+       <item>F.</item>
+       <item>G.</item>
+       <item>H.</item>
+       <item>I.</item>
+       <item>J.</item>
+       <item>K.</item>
+        </string-array>
+    <string-array name="chinesef">
+        <item>創世記</item>
+        <item>出埃及記</item>
+        <item>利未記</item>
+        <item>民數記</item>
+        <item>申命記</item>
+        <item>約書亞記</item>
+        <item>士師記</item>
+        <item>路得記</item>
+        <item>撒母耳記上</item>
+        <item>撒母耳記下</item>
+        <item>列王紀上</item>
+        <item>列王紀下</item>
+        <item>歷代志上</item>
+        <item>歷代志下</item>
+        <item>以斯拉記</item>
+        <item>尼希米記</item>
+        <item>以斯帖記</item>
+        <item>約伯記</item>
+        <item>詩篇</item>
+        <item>箴言</item>
+        <item>傳道書</item>
+        <item>雅歌</item>
+        <item>以賽亞書</item>
+        <item>耶利米書</item>
+        <item>耶利米哀歌</item>
+        <item>以西結書</item>
+        <item>但以理書</item>
+        <item>何西阿書</item>
+        <item>約珥書</item>
+        <item>阿摩司書</item>
+        <item>俄巴底亞書</item>
+        <item>約拿書</item>
+        <item>彌迦書</item>
+        <item>那鴻書</item>
+        <item>哈巴谷書</item>
+        <item>西番雅書</item>
+        <item>哈該書</item>
+		  <item>撒迦利亞書</item>
+		  <item>瑪拉基書</item>	  
+		  <item>馬太福音</item>
+		  <item>馬可福音</item>
+		  <item>路加福音</item>
+		  <item>約翰福音</item>
+		  <item>使徒行傳</item>
+		  <item>羅馬書</item>
+		  <item>哥林多前書</item>
+		  <item>哥林多後書</item>
+		  <item>加拉太書</item>
+		  <item>以弗所書</item>
+		  <item>腓立比書</item>
+		  <item>歌羅西書</item>
+		  <item>帖撒羅尼迦前書</item>
+		  <item>帖撒羅尼迦後書</item>
+		  <item>提摩太前書</item>
+		  <item>提摩太後書</item>
+		  <item>提多書</item>
+		  <item>腓利門書</item>
+		  <item>希伯來書</item>
+		  <item>雅各書</item>
+		  <item>彼得前書</item>
+		  <item>彼得後書</item>
+		  <item>約翰一書</item>
+		  <item>約翰二書</item>
+		  <item>約翰三書</item>
+		  <item>猶大書</item>
+		  <item>啟示錄</item>
+    </string-array>
+    <string-array name="chineses">
+        <item>創</item>
+        <item>出</item>
+        <item>利</item>
+        <item>民</item>
+        <item>申</item>
+        <item>書</item>
+        <item>士</item>
+        <item>得</item>
+        <item>撒上</item>
+        <item>撒下</item>
+        <item>王上</item>
+        <item>王下</item>
+        <item>代上</item>
+        <item>代下</item>
+        <item>拉</item>
+        <item>尼</item>
+        <item>斯</item>
+        <item>伯</item>
+        <item>詩</item>
+        <item>箴</item>
+        <item>傳</item>
+        <item>歌</item>
+        <item>賽</item>
+        <item>耶</item>
+        <item>哀</item>
+        <item>結</item>
+        <item>但</item>
+        <item>何</item>
+        <item>珥</item>
+        <item>摩</item>
+        <item>俄</item>
+        <item>拿</item>
+        <item>彌</item>
+        <item>鴻</item>
+        <item>哈</item>
+        <item>番</item>
+        <item>該</item>
+		  <item>亞</item>
+		  <item>瑪</item>	  
+		  <item>太</item>
+		  <item>可</item>
+		  <item>路</item>
+		  <item>約</item>
+		  <item>徒</item>
+		  <item>羅</item>
+		  <item>林前</item>
+		  <item>林後</item>
+		  <item>加</item>
+		  <item>弗</item>
+		  <item>腓</item>
+		  <item>西</item>
+		  <item>帖前</item>
+		  <item>帖後</item>
+		  <item>提前</item>
+		  <item>提後</item>
+		  <item>多</item>
+		  <item>門</item>
+		  <item>來</item>
+		  <item>雅</item>
+		  <item>彼前</item>
+		  <item>彼後</item>
+		  <item>約一</item>
+		  <item>約二</item>
+		  <item>約三</item>
+		  <item>猶</item>
+		  <item>啟</item>
+    </string-array>
+    <string-array name="TPE">
+        <item>n</item>
+        <item>v</item>
+        <item>a</item>
+        <item>r</item>
+        <item>rp</item>
+        <item>rd</item>
+        <item>ri</item>
+        <item>rr</item>
+        <item>ru</item>
+        <item>ra</item>
+        <item>c</item>
+        <item>x</item>
+        <item>i</item>
+        <item>p</item>
+        <item>t</item>
+        <item>d</item>
+        <item>dr</item>
+        <item>drp</item>
+        <item>crp</item>
+        <item>rf</item>
+     </string-array>  
+         <string-array name="TPC">
+        <item>名詞</item>
+        <item>動詞</item>
+        <item>形容詞</item>
+        <item>代名詞</item>
+        <item>人稱代名詞</item>
+        <item>指示代名詞</item>
+        <item>疑問代名詞</item>
+        <item>關係代名詞</item>
+        <item>不定代名詞</item>
+        <item>冠詞</item>
+        <item>連接詞</item>
+        <item>連接詞，助語字</item>
+        <item>感嘆詞</item>
+        <item>介系詞</item>
+        <item>質詞</item>
+        <item>副詞</item>
+        <item>關係副詞</item>
+        <item>副詞加人稱代名詞</item>
+        <item>連接詞加人稱代名詞</item>
+        <item>反身代名詞</item> 
+        </string-array> 
+     <string-array name="NPMSG">
+         <item>主格 </item>
+         <item>所有格 </item>
+         <item>間接受格 </item>
+         <item>直接受格 </item>
+         <item>呼格 </item>
+         <item>單數 </item>
+         <item>複數 </item>
+         <item>雙數 </item>
+         <item>陽性 </item>
+         <item>陰性 </item>
+         <item>中性 </item>
+         <item>第一人稱 </item>
+         <item>第二人稱 </item>
+         <item>第三人稱 </item>
+         <item>現在 </item>
+         <item>不完成 </item>
+         <item>未來 </item>
+         <item>第一簡單過去 </item>
+         <item>第二簡單過去 </item>
+         <item>過去 </item>
+         <item>第一完成 </item>
+         <item>第二完成 </item>
+         <item>過去完成 </item>
+         <item>完成 </item>
+         <item>第二未來 </item>
+         <item>主動 </item>
+         <item>關身 </item>
+         <item>被動 </item>
+         <item>關身形主動意 </item>
+         <item>被動形主動意 </item>
+         <item>直說語氣 </item>
+         <item>命令語氣 </item>
+         <item>假設語氣 </item>
+         <item>期望語氣 </item>
+         <item>不定詞 </item>
+         <item>分詞 </item>
+         <item>比較級 </item>
+         <item>最高級 </item>
+         </string-array>
+    <string name="hello">信望愛聖經工具</string>
+    <string name="app_name">信望愛聖經工具</string>
+    <string name="ask_book">請輸入書卷</string>
+    <string name="ask_chap">章</string>
+    <string name="ask_sec">節</string>
+    <string name="ask_read">閱讀</string>
+    <string name="search_bot">搜尋</string>
+    <string name="ask_sel">重選</string>
+    <string name="chap_prev">前章</string>
+    <string name="chap_next">後章</string>
+    <string name="sn_box">原文</string>
+    <string name="go_text">經文</string>
+    <string name="go_comm">註釋</string>
+    <string name="sec_prev">前段</string>
+    <string name="sec_next">後段</string>
+    <string name="no_select">目前沒有選定</string>
+    <string name="msg_selected">目前選定：</string>
+    <string name="nonet">此功能需要使用網路連線，請</string>
+    <string name="enablenet">打開網路連線才能使用</string>
+    <string name="msg_per">第</string>
+    <string name="msg_chap">章</string>
+    <string name="msg_chap_song">篇</string>
+    <string name="msg_sec">節</string>
+    <string name="msg_comm">註釋</string>
+    <string name="msg_orig">原文</string>
+    <string name="msg_sn">編號</string>
+    <string name="msg_orig_orig">原型</string>
+    <string name="msg_exp">簡義</string>
+    <string name="msg_pro">詞性</string>
+    <string name="msg_ana">分析</string>
+    <string name="msg_remark">備註</string>
+    <string name="msg_translate">直譯</string>
+    <string name="msg_parsing">字彙分析</string>
+    <string name="msg_toomany">資料太多了，超過400筆！</string>
+    <string name="msg_nodata">很抱歉，此段落註釋尚未完工!</string>
+    <string name="msg_nodata1">查無此資料！</string>
+    <string name="msg_search_again">按此重新查詢</string>
+    <string name="msg_total">總共</string>
+    <string name="msg_item">筆</string>
+    <string name="msg_history">選擇歷史經文</string>
+    <string name="msg_select_bible">選擇聖經章節</string>
+    <string name="clear_history">清除歷史紀錄</string>
+    <string name="go_hist">紀錄</string>
+    <string name="msg_goto">跳到</string>
+    <string name="set_pmode">註釋</string>
+    <string name="msg_about">關於</string>
+    <string name="msg_about_us">關於我們</string>
+    <string name="msg_finish">離開</string>
+    <string name="msg_memo">筆記</string>
+    <string name="msg_ubs">聯：</string>
+    <string name="msg_wh">韋：</string>
+    <string name="msg_merge_last_sec">併於上節</string>
+    <string name="msg_setup">設定</string>
+    <string name="sn_boxlong">原文編號</string>
+    <string name="text_size">文字大小</string>
+    <string name="parsing_download">下載字彙分析</string>
+    <string name="comment_download">下載註釋</string>
+    <string name="parsing_erase">刪除字彙分析</string>
+    <string name="comment_erase">刪除註釋</string>
+    <string name="download">下載</string>
+    <string name="erase">刪除</string>
+    <string name="upgrade">更新</string>
+    <string name="parsing_upgrade">更新字彙分析</string>
+    <string name="comment_upgrade">更新註釋</string>
+    <string name="msg_complete">完成</string>
+    <string name="msg_view">檢視</string>
+    <string name="msg_content">內容</string>
+    <string name="msg_wfcolor">經文字體顏色</string>
+    <string name="msg_wbcolor">經文背景顏色</string>
+    <string name="msg_tfcolor">字典字體顏色</string>
+    <string name="msg_tbcolor">字典背景顏色</string>
+    <string name="msg_sR">紅</string>
+    <string name="msg_sG">綠</string>
+    <string name="msg_sB">藍</string>
+    <string name="msg_mprev">&lt;</string>
+    <string name="msg_mnext">&gt;</string>
+    <string name="msg_msave">Save</string>
+    <string name="msg_mmail">匯出</string>
+    <string name="msg_mtime">紀錄時間:</string>
+    <string name="msg_cbdag">浸宣中文希臘文字典</string>
+    <string name="sample_txt">M</string>
+    <string name="msg_reset">回復預設值</string>
+    <string name="textver">版本對照</string>
+    <string name="Gestureon">手勢控制啟動</string>
+    <string name="Gestureoff">手勢控制關閉</string>
+    <string name="sn_verse">出現經文</string>
+    <string name="msg_Rotate">畫面模式：</string>
+    <string name="msg_auto">自動</string>
+    <string name="msg_port">直式</string>
+    <string name="msg_land">橫式</string>
+    <string name="memoGestureon">長按啟動</string>
+    <string name="memoGestureoff">長按不動</string>
+    <string name="dbversion">2021-12-30 05:50:01</string>
+    <string name="msg_gosetup">建議透過「設定」功能下載經文、字彙分析與註釋資料離線使用，以加速查詢</string>
+    <string name="db_pre"></string>
+    <string name="msg_two_version_fail">兩版本都無法閱讀!請重新設定版本對照</string>
+    <string name="msg_fhl">本系統由信望愛資訊中心提供，如果您需要更完整的功能，請至
+         https://bible.fhl.net 信望愛信仰與聖經資源中心網站。\n
+        新版功能：手指左右橫劃可翻頁，對角線劃動可切換註釋與經文畫面\n
+        恢復本經文由台灣福音書房 http://www.twgbr.org.tw 授權給信望愛資訊中心網路刊載用。\n
+        《現代中文譯本》©1995,2019版權屬於聯合聖經公會，由台灣聖經公會授權信望愛站使用。\n
+        Open Han字型©2016 by UBS Open Han Bible Project. 由台灣聖經公會授權信望愛站使用\n
+        《現代語譯本》,《現代客語譯本》由台灣聖經公會授權信望愛站使用\n
+       《聖經新譯本》©1976, 1992, 1999, 2001, 2005, 2010版權屬於環球聖經公會 http://www.wwbible.org \n
+          台、客語Unicode字型來自SIL International http://scripts.sil.org 
+       \n希臘文有聲聖經來自 http://www.ccel.org/ccel/bible/gntwh.html 。</string>
+    <string name="datapath">/data/data/cbol.CBOLbibleActivity/databases/</string>
+    <string name="sdpath">/CBOL</string>
+    <string name="db_name">cbol.db</string>
+    <string name="db_source">bible_little.zip</string>
+    <string name="ncv_source">bible_ncvaes.zip</string>
+    <string name="ncv_name">bible_ncv.db</string>
+    <string name="GBCODE">0</string>
+    <string name="IV"></string>
+    <string name="KEY"></string>
+</resources>

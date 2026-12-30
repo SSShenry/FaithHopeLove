@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_height="wrap_content"  
+android:layout_width="fill_parent"  
+> 
+<RelativeLayout 
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" >
+ 
+    <CheckBox
+        android:id="@+id/strongbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:text="@string/sn_boxlong" >
+    </CheckBox>
+    <TextView
+        android:id="@+id/textver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/strongbox"
+        android:text="@string/textver" />
+    <Spinner
+        android:id="@+id/spin_version1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textver"
+        android:layout_alignParentLeft="true" />
+     <Button
+        android:id="@+id/version1_download"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="false"
+        android:layout_alignBottom="@+id/spin_version1"
+        android:layout_toRightOf="@+id/spin_version1" />
+    <Spinner
+        android:id="@+id/spin_version2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/spin_version1"
+         />
+    <Button
+        android:id="@+id/version2_download"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/spin_version1"
+        android:maxHeight="100dp"
+        android:clickable="false"
+        android:layout_alignTop="@+id/spin_version2"
+        android:layout_toRightOf="@+id/spin_version2" /> 
+    <Button
+        android:id="@+id/parsing_download"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/spin_version2"
+        android:layout_alignParentLeft="true"
+        android:text="@string/parsing_download" />
+
+    <Button
+        android:id="@+id/comment_download"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/parsing_download"
+        android:layout_alignBottom="@+id/parsing_download"
+        android:layout_toRightOf="@+id/parsing_download"
+        android:text="@string/comment_download" />
+
+
+    <Button
+    android:id="@+id/stop_setup"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/comment_download"
+    android:text="@string/msg_complete" />
+
+    <ToggleButton
+        android:id="@+id/GestureButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/strongbox"
+        android:layout_toRightOf="@+id/strongbox"
+        android:textOff="@string/Gestureoff"
+        android:textOn="@string/Gestureon" />
+
+</RelativeLayout>
+</ScrollView>

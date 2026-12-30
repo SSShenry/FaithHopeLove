@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<items version="2" >
+
+    <item
+        jar="/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/incremental-runtime-classes/debug/instant-run.jar"
+        jumboMode="true"
+        revision="22.0.1"
+        sha1="4454078c216c1c5afa4e8c3704454161eb6c6256">
+        <dex dex="/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/transforms/dex/debug/folders/1000/10/instant-run_8e590bb68b63c57ae8721703309339f24cc9455d/classes.dex" />
+    </item>
+    <item
+        jar="/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/incremental-classes/debug/instant-run-bootstrap.jar"
+        jumboMode="true"
+        revision="22.0.1"
+        sha1="0c3628539856e7a406e2c7945c929cee9a80352b">
+        <dex dex="/home/tjm/StudioProjects/cbol.CBOLbibleActivity/app/build/intermediates/transforms/dex/debug/folders/1000/10/instant-run-bootstrap_82713d868f7b331cad9102d086ec4388214edb8f/classes.dex" />
+    </item>
+
+</items>

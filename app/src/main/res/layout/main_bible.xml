@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+    <WebView android:id="@+id/bible_v"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_alignParentTop="true"
+     />  
+    <LinearLayout 
+        android:id="@+id/buttonbar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        style="@android:style/ButtonBar" >
+        
+    <Button android:id="@+id/go_sel"
+        		android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content" 
+            android:text="@string/ask_sel"
+            />
+    <Button android:id="@+id/prev_chap"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/chap_prev"
+            />
+    <Button android:id="@+id/next_chap"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/chap_next"
+            />
+   <Button android:id="@+id/go_orig"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_orig"
+            />
+    <Button android:id="@+id/go_comm"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/go_comm"
+            />
+    <Button android:id="@+id/bot_search"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/search_bot"
+            />
+          <Button android:id="@+id/go_hist"
+            android:minWidth="45dp"
+            android:layout_width="wrap_content"
+            android:padding="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/go_hist"
+            />
+</LinearLayout>
+
+       
+     
+
+</RelativeLayout>
