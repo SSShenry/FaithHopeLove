@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">信望愛聖經工具(測試版)</string>
+    <string name="app_name">信望愛聖經工具(測試版)</string>
+    <string name="datapath">/data/data/cbol.CBOLbibleActivity.debug/databases/</string>
+    <string name="sdpath">/CBOL_debug</string>
+</resources>

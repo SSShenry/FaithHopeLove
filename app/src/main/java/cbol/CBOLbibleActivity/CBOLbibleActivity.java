@@ -3315,7 +3315,7 @@ public class CBOLbibleActivity extends Activity {
     StatFs statFs;
     private void init_db()
     {
-         String DB_PATH =getString(R.string.datapath);
+         String DB_PATH = getApplicationInfo().dataDir + "/databases/";
  		 String DB_NAME = getString(R.string.db_name);
  		 String DB_SOURCE = getString(R.string.db_source);
          String NCV_SOURCE = getString(R.string.ncv_source);
@@ -3330,14 +3330,14 @@ public class CBOLbibleActivity extends Activity {
  		 File SDCardpath = Environment.getExternalStorageDirectory();
          File myDataPath = new File( SDCardpath.getAbsolutePath() + SD_PATH );
          if( !myDataPath.exists() ) myDataPath.mkdirs();
-         //check if not SDcard, use default path
-         if (!myDataPath.exists()) 
+         //check if not SDcard or not writable (Scoped Storage), use app internal path
+         if (!myDataPath.exists() || !myDataPath.canWrite()) 
             {
         	    if ((new File(DB_PATH + DB_NAME)).exists() == false) 
         	     {
         	    	File f = new File(DB_PATH);
         	    	if (!f.exists()) {
-        	    		f.mkdir();
+        	    		f.mkdirs();
         	    	}
         	     }
         	 	BIBLE_DB_File=DB_PATH+DB_NAME;
