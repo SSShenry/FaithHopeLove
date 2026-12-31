@@ -13,10 +13,31 @@ android {
         }
     }
 
+    signingConfigs {
+        customSign {
+            def ksPath = System.getenv("SIGNING_KEYSTORE_PATH")
+            if (ksPath != null && !ksPath.isEmpty() && file(ksPath).exists()) {
+                storeFile file(ksPath)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+            if (signingConfigs.customSign.storeFile != null) {
+                signingConfig signingConfigs.customSign
+            }
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            if (signingConfigs.customSign.storeFile != null) {
+                signingConfig signingConfigs.customSign
+            }
         }
     }
 }

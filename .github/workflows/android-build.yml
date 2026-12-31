@@ -37,49 +37,65 @@ jobs:
           java-version: '11'
           cache: 'gradle'
 
-      - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
-
-      - name: Build Debug APK
-        run: ./gradlew assembleDebug --stacktrace
-
-      - name: Build Release APK
-        run: ./gradlew assembleRelease --stacktrace
-
-      - name: Sign Release APK (optional, when signing secrets are configured)
-        id: sign_release
+      - name: Prepare persistent signing keystore
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          UNSIGNED_APK="$(find app/build/outputs/apk/release -maxdepth 1 -name '*.apk' | head -n 1)"
-          if [ -z "$UNSIGNED_APK" ]; then
-            echo "Release APK not found!" >&2
-            exit 1
-          fi
-          SIGNED_APK="app/build/outputs/apk/release/app-release-signed.apk"
           if [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEYSTORE_PASSWORD" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASSWORD" ]; then
-            echo "Signing secrets detected. Aligning and signing Release APK..."
-            echo "$KEYSTORE_BASE64" | base64 --decode > release.keystore
-            "${ANDROID_HOME}/build-tools/29.0.2/zipalign" -v -p 4 "$UNSIGNED_APK" app-release-aligned.apk
-            "${ANDROID_HOME}/build-tools/29.0.2/apksigner" sign \
-              --ks release.keystore \
-              --ks-pass "env:KEYSTORE_PASSWORD" \
-              --ks-key-alias "$KEY_ALIAS" \
-              --key-pass "env:KEY_PASSWORD" \
-              --out "$SIGNED_APK" \
-              app-release-aligned.apk
-            "${ANDROID_HOME}/build-tools/29.0.2/apksigner" verify "$SIGNED_APK"
-            rm -f release.keystore app-release-aligned.apk
-            echo "release_apk=$SIGNED_APK" >> "$GITHUB_OUTPUT"
+            KS_FILE="${RUNNER_TEMP}/signing.jks"
+            echo "$KEYSTORE_BASE64" | base64 --decode > "$KS_FILE"
+            chmod 600 "$KS_FILE"
+            echo "SIGNING_KEYSTORE_PATH=$KS_FILE" >> "$GITHUB_ENV"
+            echo "Persistent signing keystore prepared for Debug & Release builds."
           else
-            echo "Signing secrets not configured. Uploading unsigned Release APK."
-            echo "release_apk=$UNSIGNED_APK" >> "$GITHUB_OUTPUT"
+            echo "Signing secrets not available (e.g. external fork PR); Debug will use temporary debug key and Release will be unsigned."
           fi
 
-      - name: Upload Debug APK artifact
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build Debug (Test) APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Build Release APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: Verify APK package IDs, labels, and signatures
+        run: |
+          AAPT="${ANDROID_HOME}/build-tools/29.0.2/aapt"
+          APKSIGNER="${ANDROID_HOME}/build-tools/29.0.2/apksigner"
+
+          DEBUG_APK="$(find app/build/outputs/apk/debug -maxdepth 1 -name '*.apk' | head -n 1)"
+          RELEASE_APK="$(find app/build/outputs/apk/release -maxdepth 1 -name '*.apk' | head -n 1)"
+
+          echo "=== Debug (Test) APK: $DEBUG_APK ==="
+          "$AAPT" dump badging "$DEBUG_APK" | grep -E "^package:|^application-label:"
+          "$APKSIGNER" verify --print-certs "$DEBUG_APK"
+
+          echo "=== Release APK: $RELEASE_APK ==="
+          "$AAPT" dump badging "$RELEASE_APK" | grep -E "^package:|^application-label:"
+          if [ -n "${SIGNING_KEYSTORE_PATH:-}" ]; then
+            "$APKSIGNER" verify --print-certs "$RELEASE_APK"
+          else
+            echo "Release APK is unsigned (no signing secrets present)."
+          fi
+
+      - name: Clean up temporary signing keystore
+        if: always()
+        run: rm -f "${RUNNER_TEMP}/signing.jks"
+
+      - name: Upload Debug (Test) APK artifact
         uses: actions/upload-artifact@v7
         with:
           name: FaithHopeLove-debug-apk
@@ -91,7 +107,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: FaithHopeLove-release-apk
-          path: ${{ steps.sign_release.outputs.release_apk }}
+          path: app/build/outputs/apk/release/*.apk
           retention-days: 30
           if-no-files-found: error
 
